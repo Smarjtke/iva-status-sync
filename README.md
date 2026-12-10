@@ -44,4 +44,4 @@ JINA_API_KEY, DEEPINFRA_API_KEY
 
 ## Network
 
-api.jina.ai, api.deepinfra.com
+api.jina.ai, api.deepinfra.com, host configured in MEMORY_EMBED_URL (hybrid search only)
