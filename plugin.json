@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "status-sync",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Синхронизирует короткие отчёты владельца о ходе работы с задачами и памятью без дублей и лишних выводов."
 }
