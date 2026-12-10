@@ -44,4 +44,6 @@ JINA_API_KEY, DEEPINFRA_API_KEY
 
 ## Network
 
-api.jina.ai, api.deepinfra.com, host configured in MEMORY_EMBED_URL (hybrid search only)
+api.jina.ai, api.deepinfra.com
+
+Только при включённом hybrid-поиске. Если задан `MEMORY_EMBED_URL`, Iva подключается вместо этих адресов к hostname из настроенного владельцем URL.
